@@ -17,8 +17,8 @@
 .panel-art { position: relative; min-height: 320px; display: grid; place-items: center; padding: 24px; }
 .panel-art svg { width: 100%; height: auto; max-width: 560px; max-height: 100%; overflow: visible; }
 
-.p-garuda { background: var(--sky); color: var(--ink); }
-.p-garuda .panel-art { background: var(--ink-2); color: var(--paper); }
+.p-garuda { background: #E8DDD0; color: var(--ink); }
+.p-garuda .panel-art { background: #28231F; color: var(--paper); }
 .garuda-preview { margin: 0; width: 100%; max-width: 560px; }
 .garuda-preview img { display: block; width: 100%; height: auto; }
 .garuda-preview figcaption { margin-top: 12px; font-size: 13px; text-align: center; }
