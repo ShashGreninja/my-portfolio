@@ -4,14 +4,12 @@
   .hwrap { position: relative; }
   .gallery-progress {
     position: absolute; left: var(--gutter); right: var(--gutter); bottom: 22px;
-    display: grid; grid-template-columns: minmax(0, 14em) minmax(0, 1fr) auto; align-items: center; gap: 20px;
+    display: grid; grid-template-columns: minmax(0, 14em) minmax(0, 1fr); align-items: center; gap: 20px;
     font-size: 14px; color: #B7BBCB;
   }
   .gp-name { color: var(--paper); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .gp-track { height: 2px; background: var(--line-inv); border-radius: 2px; overflow: hidden; }
   .gp-track i { display: block; height: 100%; background: var(--signal); transform-origin: 0 50%; transform: scaleX(0); }
-  .gp-count { font-variant-numeric: tabular-nums; }
-  .gp-count b { color: var(--paper); font-weight: 600; }
 }
 
 /* ---------- pointer spotlight on project panels ---------- */
