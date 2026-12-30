@@ -19,25 +19,21 @@
 
 .p-garuda { background: #E8DDD0; color: var(--ink); }
 .p-garuda .panel-art { background: #28231F; color: var(--paper); }
-.garuda-preview { margin: 0; width: 100%; max-width: 560px; }
-.garuda-preview img { display: block; width: 100%; height: auto; }
-.garuda-preview figcaption { margin-top: 12px; font-size: 13px; text-align: center; }
+.shot { margin: 0; width: 100%; max-width: 560px; }
+.shot img { display: block; width: 100%; height: auto; }
+.shot figcaption { margin-top: 12px; font-size: 13px; text-align: center; }
 
 .p-nest { background: var(--bone); color: var(--ink); }
 .p-nest .panel-art { background: var(--paper); color: var(--cobalt); }
-.p-spark { background: var(--cobalt); color: #fff; }
-.p-spark .panel-art { background: rgba(255, 255, 255, .07); }
-.p-stc { background: var(--ink-2); color: var(--paper); }
-.p-stc .panel-art { background: rgba(255, 255, 255, .04); color: var(--signal); }
-.p-edge { background: var(--signal); color: var(--ink); }
-.p-edge .panel-art { background: var(--ink); color: var(--signal); }
-/* deep evergreen panel; the illustration keeps a pale sky ground so the AQI colours read true */
-.p-chiku { background: var(--evergreen); color: #EAF5EF; }
-.p-chiku .panel-art { background: var(--sky); }
-.p-chiku .tag { color: #9FE3BF; }
-.p-chiku .panel-link:hover { background: #fff; border-color: #fff; color: var(--ink); }
-.p-chiku .panel-link.primary { background: #9FE3BF; border-color: #9FE3BF; color: var(--evergreen); }
-.p-chiku .panel-link.primary:hover { background: #fff; border-color: #fff; color: var(--ink); }
+
+.p-shushit { background: var(--signal); color: var(--ink); }
+.p-shushit .panel-art { background: #000; color: var(--paper); }
+.p-prov { background: var(--evergreen); color: #EAF5EF; }
+.p-prov .panel-art { background: #C6FF2E; color: var(--ink); }
+.p-prov .tag { color: #C6FF2E; }
+.p-prov .panel-link:hover { background: #fff; border-color: #fff; color: var(--ink); }
+.p-prov .panel-link.primary { background: #C6FF2E; border-color: #C6FF2E; color: var(--evergreen); }
+.p-prov .panel-link.primary:hover { background: #fff; border-color: #fff; color: var(--ink); }
 
 /* live demo / source links inside a panel */
 .panel-links { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -64,24 +60,9 @@
 }
 
 /* small looping motions inside the project illustrations */
-.blink { animation: blink 1.1s steps(2) infinite; }
-@keyframes blink { 50% { opacity: 0; } }
-.draw { stroke-dasharray: 600; stroke-dashoffset: 600; animation: draw 3.6s var(--ease) infinite; }
-@keyframes draw { 0% { stroke-dashoffset: 600; } 55%, 100% { stroke-dashoffset: 0; } }
 .orbit { animation: orbit 14s linear infinite; transform-origin: 200px 150px; }
 @keyframes orbit { to { transform: rotate(360deg); } }
-.tile-lit { animation: lit 4s infinite; }
-@keyframes lit { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
-.packet { animation: packet 2.8s var(--ease) infinite; }
-@keyframes packet { 0% { transform: translateX(0); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(150px); opacity: 0; } }
-
-.sparrow { animation: hop 2.6s var(--ease) infinite; }
-@keyframes hop { 0%, 70%, 100% { translate: 0 0; } 78% { translate: 0 -7px; } 86% { translate: 0 0; } 92% { translate: 0 -3px; } }
-.best-window { animation: lit 3.2s infinite; }
-.budget-ring { animation: ring 3.6s var(--ease) infinite; }
-@keyframes ring { 0% { stroke-dasharray: 0 125.7; } 45%, 100% { stroke-dasharray: 22.6 125.7; } }
 
 @media (prefers-reduced-motion: reduce) {
-  .blink, .draw, .orbit, .tile-lit, .packet, .sparrow, .best-window, .budget-ring { animation: none; }
-  .draw { stroke-dashoffset: 0; }
+  .orbit { animation: none; }
 }
